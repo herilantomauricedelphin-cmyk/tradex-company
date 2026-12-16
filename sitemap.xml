@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://tradex-company.com/?lang=fr</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tradex-company.com/?lang=fr"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tradex-company.com/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tradex-company.com/?lang=fr"/>
+  </url>
+  <url>
+    <loc>https://tradex-company.com/?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tradex-company.com/?lang=fr"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tradex-company.com/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tradex-company.com/?lang=fr"/>
+  </url>
+  <url>
+    <loc>https://tradex-company.com/fr/sourcing-international/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tradex-company.com/fr/sourcing-international/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tradex-company.com/en/international-sourcing/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tradex-company.com/fr/sourcing-international/"/>
+  </url>
+  <url>
+    <loc>https://tradex-company.com/en/international-sourcing/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tradex-company.com/fr/sourcing-international/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tradex-company.com/en/international-sourcing/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tradex-company.com/fr/sourcing-international/"/>
+  </url>
+  <url>
+    <loc>https://tradex-company.com/fr/groupage-fret/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tradex-company.com/fr/groupage-fret/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tradex-company.com/en/freight-consolidation/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tradex-company.com/fr/groupage-fret/"/>
+  </url>
+  <url>
+    <loc>https://tradex-company.com/en/freight-consolidation/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tradex-company.com/fr/groupage-fret/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tradex-company.com/en/freight-consolidation/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tradex-company.com/fr/groupage-fret/"/>
+  </url>
+  <url>
+    <loc>https://tradex-company.com/fr/export-madagascar/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tradex-company.com/fr/export-madagascar/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tradex-company.com/en/madagascar-exports/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tradex-company.com/fr/export-madagascar/"/>
+  </url>
+  <url>
+    <loc>https://tradex-company.com/en/madagascar-exports/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tradex-company.com/fr/export-madagascar/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tradex-company.com/en/madagascar-exports/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tradex-company.com/fr/export-madagascar/"/>
+  </url>
+</urlset>

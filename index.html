@@ -3,45 +3,106 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>TRADEX COMPANY | Sourcing, Import-Export & Logistique à Madagascar</title>
-  <meta name="title" content="TRADEX COMPANY | Sourcing, Import-Export & Logistique à Madagascar">
-  <meta name="description" content="TRADEX COMPANY accompagne vos projets d'import-export, sourcing international, groupage fret, exportation malgache et formalités douanières depuis Madagascar.">
-  <meta name="keywords" content="TRADEX COMPANY Madagascar, sourcing Madagascar, import export Madagascar, groupage fret, export vanille Madagascar, épices Madagascar, transit douane, freight forwarding">
+  <title>TRADEX COMPANY | Import-export à Madagascar</title>
+  <meta name="title" content="TRADEX COMPANY | Import-export à Madagascar">
+  <meta name="description" content="Sourcing et import-export à Madagascar : groupage maritime ou aérien, exportation de produits malgaches et formalités douanières. Contactez TRADEX COMPANY.">
   <meta name="author" content="TRADEX COMPANY">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
   <meta name="theme-color" content="#050C1B">
-  <link rel="canonical" href="https://www.tradex-company.com/">
-  <link rel="alternate" hreflang="fr" href="https://www.tradex-company.com/?lang=fr">
-  <link rel="alternate" hreflang="en" href="https://www.tradex-company.com/?lang=en">
-  <link rel="alternate" hreflang="x-default" href="https://www.tradex-company.com/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="canonical" href="https://tradex-company.com/?lang=fr">
+  <link rel="alternate" hreflang="fr" href="https://tradex-company.com/?lang=fr">
+  <link rel="alternate" hreflang="en" href="https://tradex-company.com/?lang=en">
+  <link rel="alternate" hreflang="x-default" href="https://tradex-company.com/?lang=fr">
 
   <meta property="og:type" content="website">
   <meta property="og:locale" content="fr_FR">
   <meta property="og:locale:alternate" content="en_US">
   <meta property="og:site_name" content="TRADEX COMPANY">
-  <meta property="og:title" content="TRADEX COMPANY | Sourcing & Import-Export à Madagascar">
-  <meta property="og:description" content="Sourcing mondial, groupage maritime et aérien, exportation malgache et accompagnement douanier avec TRADEX COMPANY.">
-  <meta property="og:url" content="https://www.tradex-company.com/">
+  <meta property="og:title" content="TRADEX COMPANY | Import-export à Madagascar">
+  <meta property="og:description" content="Sourcing et import-export à Madagascar : groupage maritime ou aérien, exportation de produits malgaches et formalités douanières. Contactez TRADEX COMPANY.">
+  <meta property="og:url" content="https://tradex-company.com/?lang=fr">
 
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="TRADEX COMPANY | Import-Export Madagascar">
-  <meta name="twitter:description" content="Votre partenaire de sourcing international, fret et logistique à Madagascar.">
+  <meta name="twitter:title" content="TRADEX COMPANY | Import-export à Madagascar">
+  <meta name="twitter:description" content="Sourcing et import-export à Madagascar, groupage de fret et accompagnement douanier. Contactez TRADEX COMPANY.">
+
+  <script>
+    (function () {
+      const requestedLanguage = new URLSearchParams(window.location.search).get('lang');
+      if (requestedLanguage !== 'fr' && requestedLanguage !== 'en') return;
+
+      const language = requestedLanguage;
+      const pageUrl = `https://tradex-company.com/?lang=${language}`;
+      const title = language === 'en'
+        ? 'TRADEX COMPANY | Import-Export & Sourcing in Madagascar'
+        : 'TRADEX COMPANY | Import-export à Madagascar';
+      const description = language === 'en'
+        ? 'Import-export and sourcing in Madagascar, freight consolidation by sea or air, local product exports and customs support. Contact TRADEX COMPANY.'
+        : "Sourcing et import-export à Madagascar : groupage maritime ou aérien, exportation de produits malgaches et formalités douanières. Contactez TRADEX COMPANY.";
+
+      document.documentElement.lang = language;
+      document.title = title;
+      document.querySelector('meta[name="title"]').content = title;
+      document.querySelector('meta[name="description"]').content = description;
+      document.querySelector('link[rel="canonical"]').href = pageUrl;
+      document.querySelector('meta[property="og:url"]').content = pageUrl;
+      document.querySelector('meta[property="og:title"]').content = title;
+      document.querySelector('meta[property="og:description"]').content = description;
+      document.querySelector('meta[property="og:locale"]').content = language === 'fr' ? 'fr_FR' : 'en_US';
+      document.querySelector('meta[property="og:locale:alternate"]').content = language === 'fr' ? 'en_US' : 'fr_FR';
+      document.querySelector('meta[name="twitter:title"]').content = title;
+      document.querySelector('meta[name="twitter:description"]').content = description;
+    })();
+  </script>
 
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "Organization",
-    "name": "TRADEX COMPANY",
-    "url": "https://www.tradex-company.com/",
-    "email": "contact@tradex-company.com",
-    "telephone": "+261341101272",
-    "address": {
-      "@type": "PostalAddress",
-      "addressLocality": "Antananarivo",
-      "addressCountry": "MG"
-    },
-    "areaServed": ["MG", "FR", "MU", "CN", "AE", "IN", "TR", "TH"],
-    "knowsLanguage": ["fr", "en"]
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://tradex-company.com/#organization",
+        "name": "TRADEX COMPANY",
+        "url": "https://tradex-company.com/",
+        "logo": "https://tradex-company.com/assets/tradex-logo.png",
+        "image": "https://tradex-company.com/assets/tradex-logo.png",
+        "description": "Sourcing, import-export, groupage de fret et accompagnement douanier depuis Antananarivo, Madagascar.",
+        "email": "contact@tradex-company.com",
+        "telephone": "+261341101272",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Antananarivo",
+          "addressCountry": "MG"
+        },
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "contactType": "sales",
+          "email": "contact@tradex-company.com",
+          "telephone": "+261341101272",
+          "availableLanguage": ["French", "English"]
+        },
+        "areaServed": ["MG", "FR", "MU", "CN", "AE", "IN", "TR", "TH"],
+        "knowsAbout": [
+          "International sourcing",
+          "Import-export",
+          "Freight consolidation",
+          "Madagascar product exports",
+          "Customs documentation"
+        ],
+        "knowsLanguage": ["fr", "en"]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://tradex-company.com/#website",
+        "url": "https://tradex-company.com/",
+        "name": "TRADEX COMPANY",
+        "inLanguage": ["fr", "en"],
+        "publisher": {
+          "@id": "https://tradex-company.com/#organization"
+        }
+      }
+    ]
   }
   </script>
   
@@ -126,18 +187,12 @@
     </div>
   </div>
 
-  <!-- MAIN NAVBAR (PURE TYPOGRAPHIC BRANDING ONLY - NO LOGO GRAPHICS) -->
+  <!-- MAIN NAVBAR -->
   <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-200/80">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
       
-      <!-- Pure Typographic Logo -->
-      <a href="#" class="group flex flex-col">
-        <span class="font-display text-2xl sm:text-[26px] font-extrabold tracking-tight text-navy-900 leading-none">
-          TRADEX <span class="text-amber-600">COMPANY</span>
-        </span>
-        <span class="text-[10px] font-semibold tracking-[0.26em] text-slate-500 uppercase mt-1">
-          <span data-i18n="brand_services">IMPORT • EXPORT • LOGISTIQUE</span>
-        </span>
+      <a href="#" class="group flex items-center" aria-label="TRADEX COMPANY">
+        <img src="/assets/tradex-logo.png" alt="TRADEX — Sourcing, import-export &amp; logistique" class="h-14 sm:h-16 w-auto max-w-[150px] object-contain">
       </a>
 
       <!-- Desktop Navigation Menu -->
@@ -187,7 +242,7 @@
           </div>
 
           <h1 data-i18n="hero_title" class="text-4xl sm:text-5xl lg:text-[54px] font-extrabold tracking-tight leading-[1.12] text-white">
-            Votre partenaire stratégique de <span class="text-amber-400">sourcing mondial</span>, groupage et négoce international.
+            Votre partenaire import-export et <span class="text-amber-400">sourcing</span> à Madagascar.
           </h1>
 
           <p data-i18n="hero_subtitle" class="text-lg text-slate-300 leading-relaxed max-w-2xl">
@@ -351,6 +406,33 @@
             </a>
           </div>
         </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="expertises" class="py-20 bg-white border-t border-slate-200/70">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-3xl mb-12">
+        <span class="text-xs font-bold uppercase tracking-widest text-amber-600">TRADEX COMPANY</span>
+        <h2 data-i18n="expertise_pages_title" class="text-3xl sm:text-4xl font-extrabold text-navy-900 mt-2">Nos expertises en import-export à Madagascar</h2>
+        <p data-i18n="expertise_pages_desc" class="text-slate-600 mt-3 leading-relaxed">Explorez nos pages dédiées au sourcing international, au groupage de fret et à l’exportation de produits malgaches.</p>
+      </div>
+      <div class="grid md:grid-cols-3 gap-6">
+        <a data-service-page-link data-fr-href="/fr/sourcing-international/" data-en-href="/en/international-sourcing/" href="/fr/sourcing-international/" class="group rounded-2xl border border-slate-200 p-6 hover:border-amber-500 hover:shadow-md transition">
+          <h3 data-i18n="expertise_sourcing_title" class="text-lg font-bold text-navy-900 group-hover:text-amber-700">Sourcing international et import vers Madagascar</h3>
+          <p data-i18n="expertise_sourcing_desc" class="text-sm text-slate-600 mt-2 leading-relaxed">Recherche de fournisseurs sur plusieurs marchés et organisation des achats et du transport.</p>
+          <span data-i18n="expertise_read_more" class="inline-block mt-5 text-sm font-bold text-amber-700">Découvrir le service →</span>
+        </a>
+        <a data-service-page-link data-fr-href="/fr/groupage-fret/" data-en-href="/en/freight-consolidation/" href="/fr/groupage-fret/" class="group rounded-2xl border border-slate-200 p-6 hover:border-amber-500 hover:shadow-md transition">
+          <h3 data-i18n="expertise_freight_title" class="text-lg font-bold text-navy-900 group-hover:text-amber-700">Groupage maritime et fret aérien</h3>
+          <p data-i18n="expertise_freight_desc" class="text-sm text-slate-600 mt-2 leading-relaxed">Consolidation de marchandises et coordination logistique selon le trajet et le besoin.</p>
+          <span data-i18n="expertise_read_more" class="inline-block mt-5 text-sm font-bold text-amber-700">Découvrir le service →</span>
+        </a>
+        <a data-service-page-link data-fr-href="/fr/export-madagascar/" data-en-href="/en/madagascar-exports/" href="/fr/export-madagascar/" class="group rounded-2xl border border-slate-200 p-6 hover:border-amber-500 hover:shadow-md transition">
+          <h3 data-i18n="expertise_export_title" class="text-lg font-bold text-navy-900 group-hover:text-amber-700">Sourcing et export de produits malgaches</h3>
+          <p data-i18n="expertise_export_desc" class="text-sm text-slate-600 mt-2 leading-relaxed">Mise en relation B2B avec les producteurs et accompagnement des demandes export.</p>
+          <span data-i18n="expertise_read_more" class="inline-block mt-5 text-sm font-bold text-amber-700">Découvrir le service →</span>
+        </a>
       </div>
     </div>
   </section>
@@ -713,7 +795,7 @@
                 <i class="fa-brands fa-whatsapp text-emerald-600 mt-1"></i>
                 <div>
                   <p class="font-semibold text-navy-900">WhatsApp Business (Import / Export)</p>
-                  <a id="displayWhatsappLink" href="https://wa.me/261341101272" target="_blank" class="text-emerald-700 font-semibold text-xs hover:underline">+261 34 11 012 72</a>
+                  <a id="displayWhatsappLink" href="https://wa.me/261341101272" target="_blank" rel="noopener noreferrer" class="text-emerald-700 font-semibold text-xs hover:underline">+261 34 11 012 72</a>
                 </div>
               </div>
               <div class="flex items-start gap-3">
@@ -908,7 +990,7 @@
   </footer>
 
   <!-- FLOATING WHATSAPP BUTTON -->
-  <a id="floatingWaBtn" href="https://wa.me/261341101272" target="_blank" aria-label="Contacter Tradex Company sur WhatsApp" class="fixed bottom-6 right-6 z-40 w-14 h-14 rounded-full bg-emerald-600 hover:bg-emerald-500 text-white shadow-xl flex items-center justify-center transition transform hover:scale-105">
+  <a id="floatingWaBtn" href="https://wa.me/261341101272" target="_blank" rel="noopener noreferrer" aria-label="Contacter Tradex Company sur WhatsApp" class="fixed bottom-6 right-6 z-40 w-14 h-14 rounded-full bg-emerald-600 hover:bg-emerald-500 text-white shadow-xl flex items-center justify-center transition transform hover:scale-105">
     <i class="fa-brands fa-whatsapp text-2xl"></i>
   </a>
 
@@ -935,7 +1017,7 @@
         nav_process: "Méthode",
         nav_cta: "Demander une Cotation",
         hero_badge: "Pont Commercial entre Madagascar et les Marchés Mondiaux",
-        hero_title: "Votre partenaire stratégique de <span class=\"text-amber-400\">sourcing mondial</span>, groupage et négoce international.",
+        hero_title: "Votre partenaire import-export et <span class=\"text-amber-400\">sourcing</span> à Madagascar.",
         hero_subtitle: "De l'identification d'usines certifiées à l'étranger jusqu'à l'exportation des richesses de Madagascar : nous sécurisons vos achats, consolidons vos cargaisons et coordonnons vos dossiers douaniers.",
         hero_btn_quote: "Demander une Cotation",
         hero_btn_buyers: "Acheteurs Internationaux (Export)",
@@ -980,6 +1062,15 @@
         whatsapp_submit: "Envoyer via WhatsApp Business",
         email_submit: "Envoyer par Email",
         expertise_label: "Nos Pôles d'Expertise",
+        expertise_pages_title: "Nos expertises en import-export à Madagascar",
+        expertise_pages_desc: "Explorez nos pages dédiées au sourcing international, au groupage de fret et à l’exportation de produits malgaches.",
+        expertise_sourcing_title: "Sourcing international et import vers Madagascar",
+        expertise_sourcing_desc: "Recherche de fournisseurs sur plusieurs marchés et organisation des achats et du transport.",
+        expertise_freight_title: "Groupage maritime et fret aérien",
+        expertise_freight_desc: "Consolidation de marchandises et coordination logistique selon le trajet et le besoin.",
+        expertise_export_title: "Sourcing et export de produits malgaches",
+        expertise_export_desc: "Mise en relation B2B avec les producteurs et accompagnement des demandes export.",
+        expertise_read_more: "Découvrir le service →",
         service1_link: "Lancer une recherche produit",
         service2_link: "Réserver un espace fret",
         service3_link: "Soumettre une offre / LOI",
@@ -1082,8 +1173,8 @@
         footer_contact: "Contact & Siège",
         footer_rights: "Tous droits réservés.",
         footer_tagline: "Sourcing Mondial • Groupage Consolidé • Accompagnement Douanier",
-        seo_title: "TRADEX COMPANY | Sourcing, Import-Export & Logistique à Madagascar",
-        seo_description: "TRADEX COMPANY accompagne vos projets d'import-export, sourcing international, groupage fret, exportation malgache et formalités douanières depuis Madagascar."
+        seo_title: "TRADEX COMPANY | Import-export à Madagascar",
+        seo_description: "Sourcing et import-export à Madagascar : groupage maritime ou aérien, exportation de produits malgaches et formalités douanières. Contactez TRADEX COMPANY."
       },
       en: {
         topbar_loc: "Antananarivo, Madagascar • Global Trade Desk",
@@ -1097,7 +1188,7 @@
         nav_process: "How We Work",
         nav_cta: "Request a Quote",
         hero_badge: "Commercial Bridge Between Madagascar & Global Markets",
-        hero_title: "Your strategic partner for <span class=\"text-amber-400\">global sourcing</span>, consolidation and international trade.",
+        hero_title: "Your Madagascar partner for <span class=\"text-amber-400\">import-export</span> and sourcing.",
         hero_subtitle: "From identifying certified overseas manufacturers to exporting Madagascar's resources, we secure purchases, consolidate shipments and coordinate customs documentation.",
         hero_btn_quote: "Request a Quote",
         hero_btn_buyers: "International Buyers (Source Madagascar)",
@@ -1142,6 +1233,15 @@
         whatsapp_submit: "Send via WhatsApp Business",
         email_submit: "Send by Email",
         expertise_label: "Our Areas of Expertise",
+        expertise_pages_title: "Import-export expertise in Madagascar",
+        expertise_pages_desc: "Explore our dedicated pages for international sourcing, freight consolidation and Malagasy product exports.",
+        expertise_sourcing_title: "International sourcing and imports to Madagascar",
+        expertise_sourcing_desc: "Supplier sourcing across multiple markets and coordination of purchases and transport.",
+        expertise_freight_title: "Sea freight consolidation and air cargo",
+        expertise_freight_desc: "Cargo consolidation and logistics coordination based on route and shipment requirements.",
+        expertise_export_title: "Sourcing and exporting products from Madagascar",
+        expertise_export_desc: "B2B connections with local producers and support for export enquiries.",
+        expertise_read_more: "Explore this service →",
         service1_link: "Start a product search",
         service2_link: "Book freight space",
         service3_link: "Submit an offer / LOI",
@@ -1244,8 +1344,8 @@
         footer_contact: "Contact & Headquarters",
         footer_rights: "All rights reserved.",
         footer_tagline: "Global Sourcing • Cargo Consolidation • Customs Support",
-        seo_title: "TRADEX COMPANY | Sourcing, Import-Export & Logistics in Madagascar",
-        seo_description: "TRADEX COMPANY supports import-export, international sourcing, cargo consolidation, Malagasy product exports and customs formalities from Madagascar."
+        seo_title: "TRADEX COMPANY | Import-Export & Sourcing in Madagascar",
+        seo_description: "Import-export and sourcing in Madagascar, freight consolidation by sea or air, local product exports and customs support. Contact TRADEX COMPANY."
       }
     };
 
@@ -1253,6 +1353,15 @@
       if (lang !== 'fr' && lang !== 'en') lang = 'fr';
       document.documentElement.lang = lang;
       localStorage.setItem('tradex_language', lang);
+      const languageUrl = new URL(window.location.href);
+      languageUrl.searchParams.set('lang', lang);
+      window.history.replaceState(null, '', languageUrl);
+      const canonicalUrl = `https://tradex-company.com/?lang=${lang}`;
+      document.querySelector('link[rel="canonical"]').href = canonicalUrl;
+      document.querySelector('meta[property="og:url"]').content = canonicalUrl;
+      document.querySelectorAll('[data-service-page-link]').forEach(link => {
+        link.href = link.getAttribute(`data-${lang}-href`);
+      });
       document.getElementById('langBtnFr').className = lang === 'fr'
         ? 'px-2 py-0.5 rounded text-[11px] font-bold bg-amber-500 text-navy-950 transition'
         : 'px-2 py-0.5 rounded text-[11px] font-bold text-slate-300 hover:text-white transition';
@@ -1351,6 +1460,7 @@
       document.querySelector('meta[name="twitter:title"]').content = translations[lang].seo_title;
       document.querySelector('meta[name="twitter:description"]').content = translations[lang].seo_description;
       document.querySelector('meta[property="og:locale"]').content = lang === 'fr' ? 'fr_FR' : 'en_US';
+      document.querySelector('meta[property="og:locale:alternate"]').content = lang === 'fr' ? 'en_US' : 'fr_FR';
       setFormMode(document.getElementById('formModeInput').value);
     }
 
